@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tilt-Aware Mondrian Conformal Prediction for Glaucoma Cup-to-Disc Ratio Estimation">
+  <meta name="keywords" content="Conformal Prediction, Mondrian Calibration, Glaucoma, vCDR, Optic Disc Tilt, Retinal Fundus Segmentation">
+  <title>Tilt-Aware Mondrian Conformal Prediction for Glaucoma Cup-to-Disc Ratio Estimation</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Tilt-Aware Mondrian Conformal Prediction for Glaucoma Cup-to-Disc Ratio Estimation</h1>
+
+          <div class="is-size-5 publication-authors">
+            <br>
+            <span class="author-block">
+              <a href="mailto:smritisreeram@gmail.com">Smriti Sreeram</a>
+            </span>
+          </div>
+
+          <div class="is-size-6 publication-authors" style="margin-top: 6px;">
+            <span class="author-block">Preprint Manuscript</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="#abstract" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/smritisreeram/tilt-aware-mondrian-vcdr" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#framework" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-project-diagram"></i>
+                  </span>
+                  <span>Framework</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#BibTeX" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-quote-right"></i>
+                  </span>
+                  <span>BibTeX</span>
+                </a>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img id="teaser" width="100%" src="./static/images/teaser.svg" alt="Tilt-Aware Mondrian Conformal Prediction overview teaser" class="zoomable-img" />
+    </div>
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h4 class="subtitle has-text-centered">
+        <div class="content has-text-justified">
+          <p>
+            We evaluate a two-stage disc-cropped <b>SegFormer (<code>mit-b2</code>)</b> pipeline trained on REFUGE and ORIGA and tested on PAPILA (488 eyes, 244 patients, two independent ophthalmologists, and 10 ocular covariates), demonstrating that <b>2D optic disc tilt</b> - not axial eyeball length - drives silent conformal under-coverage:
+            <ul>
+              <li><b>Subgroup-valid uncertainty without biometer hardware:</b> Conditioning Mondrian calibration on an automated disc-tilt ratio (<code>ρ = 0.6769</code> vs. experts) restores 90% coverage on tilted discs (<code>79.71% → 90.69%</code>) and severe tilt via <b>Adaptive-Tail Mondrian</b> (<code>50.50% → 92.60%</code>), while narrowing intervals for the non-tilted majority (<code>0.2817 → 0.2676</code>).</li>
+              <li><b>Algorithmic defect vs. human disagreement floor:</b> Human inter-expert disagreement stays flat on tilted discs (<code>0.031 vs. 0.035</code>, <code>p = 0.704</code>), whereas fine-tuned AI error reaches <code>2.81×–4.61×</code> the human floor (<code>p &lt; 0.0001</code>) with a <code>15.6%</code> empty-cup failure rate.</li>
+              <li><b>Safer glaucoma referral triage:</b> Exact one-sided signed bounds halve missed <code>vCDR ≥ 0.60</code> referrals (<code>14.01% → 6.93%</code>), and 3-zone selective triage more than doubles specialist escalation on tilted discs (<code>17.42% → 39.75%</code>).</li>
+            </ul>
+          </p>
+        </div>
+      </h4>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small" style="margin-top: 20px; padding-top: 0px;">
+  <h2 class="title is-4" style="text-align: center;">Comparison between Pooled and Tilt-Aware Mondrian Conformal</h2>
+  <div class="hero-body">
+    <div class="container carousel-container">
+      <div class="simple-carousel" id="comparison-carousel">
+        <button class="carousel-nav carousel-prev" aria-label="Previous slide">&#10094;</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <img src="./static/images/compare_tilted.svg" alt="Tilted optic disc comparison" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_severe.svg" alt="Severely tilted optic disc comparison" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_healthy.svg" alt="Circular healthy optic disc comparison" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_glaucoma.svg" alt="Circular glaucomatous optic disc comparison" width="100%" class="zoomable-img">
+            </div>
+          </div>
+        </div>
+        <button class="carousel-nav carousel-next" aria-label="Next slide">&#10095;</button>
+        <div class="carousel-dots">
+          <button class="carousel-dot active" data-idx="0" aria-label="Slide 1"></button>
+          <button class="carousel-dot" data-idx="1" aria-label="Slide 2"></button>
+          <button class="carousel-dot" data-idx="2" aria-label="Slide 3"></button>
+          <button class="carousel-dot" data-idx="3" aria-label="Slide 4"></button>
+        </div>
+      </div>
+      <p class="has-text-centered is-size-6" style="color: #666; margin-top: 10px;">
+        Representative ORIGA-light fundus crops with exact disc/cup contours and fitted tilt ellipses; subgroup coverage and intervals reflect PAPILA Holdout80 (200 patient-level splits, α = 0.10). Click any figure to zoom.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Automated estimation of the vertical cup-to-disc ratio (vCDR) from 2D color fundus photographs is widely studied for glaucoma screening, yet most segmentation models report only dataset-average point accuracy without subgroup-valid uncertainty intervals. We study whether myopic ocular anatomy causes higher vCDR segmentation error than human inter-expert disagreement and whether standard pooled split-conformal prediction silently under-covers this subgroup. Using a two-stage disc-cropped SegFormer (<code>mit-b2</code>) trained on REFUGE and ORIGA and evaluated on PAPILA (488 eyes, 244 patients, two independent experts, ocular biometry), we evaluate both zero-shot inference and strictly patient-isolated 20% domain adaptation (196 unseen holdout patients, 392 eyes). Fine-tuning lowers holdout vCDR MAE by 68.8% (0.1961 to 0.0611). Contrary to the common assumption linking eyeball length directly to segmentation failure, moderate axial elongation (AL ≥ 24.5 mm) shows near-zero correlation with 2D disc ovality (<em>r</em> = +0.013, <em>p</em> = 0.771) and no excess AI error (<em>p</em> = 0.244). Instead, 2D optic disc tilt (ellipse ratio ≥ 1.20) retains a significant error penalty (+0.0334 to +0.0355 MAE, <em>p</em> ≤ 0.0024) even after adjusting for ten clinical covariates (AL, pachymetry-corrected IOP, corneal thickness, lens status, sex, diagnosis, and age). While human inter-expert disagreement stays flat on tilted discs (0.0316 vs. 0.0353, <em>p</em> = 0.704), fine-tuned AI error reaches 2.81× to 4.61× the human floor (<em>p</em> &lt; 0.0001) alongside a 15.6% empty-cup failure rate. Over 200 patient-level splits at α = 0.10, pooled conformal coverage drops to 79.71% on tilted discs (73.94% frozen; 50.50% on severe tilt ≥ 1.30). Conditioning Mondrian calibration on an automated, metadata-free disc-tilt ratio (Spearman ρ = 0.6769 vs. experts, matching inter-expert ρ = 0.6744) restores coverage to 90.69% (92.60% on severe tilt via an adaptive-tail correction) while narrowing intervals for the non-tilted majority (0.2817 to 0.2676). Finally, one-sided signed bounds halve missed vCDR ≥ 0.60 referrals (14.01% to 6.93%), and 3-zone selective triage more than doubles specialist review on tilted discs (17.42% to 39.75%), where 0 of 38 holdout eyes cross vCDR ≥ 0.60 despite a 21.1% confirmed glaucoma rate.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Subgroup Error vs. Human Disagreement Floor</h2>
+        <div class="content has-text-justified">
+          <p>
+            On the locked 80% PAPILA holdout cohort (196 unseen patients, 392 eyes), axial length (<code>AL ≥ 24.5 mm</code>) produces no excess AI error, whereas 2D optic disc tilt drives a monotonic increase in vCDR MAE up to <b>4.61× the human disagreement floor</b> and collapses pooled 90% coverage to <b>50.0%</b> in severe tilt.
+          </p>
+        </div>
+        <div class="image-area">
+          <figure>
+            <img src="./static/images/fig_subgroup_floor.svg" alt="Subgroup MAE vs human disagreement floor and 5-bin monotonic dose-response" width="100%" class="zoomable-img">
+            <figcaption>10,000 patient-clustered bootstraps on PAPILA Holdout80. Severe visual field loss (MD ≤ −6 dB) raises human disagreement too (0.057, ratio 1.64×, p = 0.067), separating intrinsic ambiguity from the algorithmic defect on tilted discs.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Pooled vs. Tilt-Aware Mondrian Conformal Calibration</h2>
+        <div class="content has-text-justified">
+          <p>
+            Across 200 stratified patient-level splits and 32 multi-factor ablation arms (α ∈ {0.05, 0.10, 0.20}, all expert references, and single-eye protocols), Tilt-Aware Mondrian consistently restores target coverage on tilted discs, while <b>Adaptive-Tail Mondrian</b> rescues rare severe-tilt tails where exact Mondrian hits its finite-sample cap (<code>n_cal = 5 &lt; 9</code>).
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/fig_conformal_ablations.svg" alt="Pooled vs Mondrian coverage and 32-arm ablation stability" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Clinical Referral Triage &amp; The Tilted-Disc Paradox</h2>
+        <div class="content has-text-justified">
+          <p>
+            Exact one-sided signed bounds shrink the pooled margin by 75% (<code>+0.0354</code> vs. <code>±0.1416</code>) and cut missed <code>vCDR ≥ 0.60</code> referrals in half (<code>14.01% → 6.93%</code>). Because <b>0 of 38 tilted holdout eyes</b> cross <code>vCDR ≥ 0.60</code> despite a <b>21.1% confirmed glaucoma rate</b> (30.0% in severe tilt), Mondrian 3-zone selective triage doubles specialist escalation on tilted discs while safely auto-deferring more non-tilted eyes.
+          </p>
+        </div>
+        <div class="two-col-grid">
+          <figure>
+            <img src="./static/images/fig_triage_left.svg" alt="3-zone selective clinical triage comparison" width="100%" class="zoomable-img">
+            <figcaption>3-zone selective triage around vCDR = 0.60 (α = 0.10).</figcaption>
+          </figure>
+          <figure>
+            <img src="./static/images/fig_triage_right.svg" alt="Tilted-disc vCDR paradox" width="100%" class="zoomable-img">
+            <figcaption>True vCDR ≥ 0.60 vs. confirmed glaucoma prevalence by tilt.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Full 10-Covariate Clinical Confounder Audit</h2>
+        <div class="content has-text-justified">
+          <p>
+            Adjusting simultaneously for axial length, CCT-corrected IOP (PAPILA Table 3), central corneal thickness, phakic/pseudophakic lens status, sex, diagnosis, and age confirms that <b>2D optic disc tilt (≥ 1.20)</b> is the sole statistically significant predictor of AI vCDR error (<code>+0.0355</code>, <code>p = 0.0016</code>; exchangeable GEE <code>p = 0.006</code>), while IOP, CCT, lens status, and sex show zero conformal under-coverage.
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/fig_covariates.svg" alt="10-covariate multivariable regression forest plot and clinical axis coverage" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="framework">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Framework</h2>
+        <div class="content has-text-justified">
+          <p>
+            The end-to-end pipeline of Tilt-Aware Mondrian Conformal vCDR is shown below: coarse optic disc localization crops a 2.0× high-resolution window for Stage 2 <code>SegFormer (mit-b2)</code>, followed by NaN-safe vCDR and ellipse tilt estimation, Adaptive-Tail Mondrian calibration, and 3-zone clinical referral triage.
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/framework.svg" alt="Two-stage SegFormer and Adaptive-Tail Mondrian framework diagram" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section pt-0" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-4">Citation</h2>
+    <pre class="selectable"><code>@misc{sreeram2026tiltaware,
+  title   = {Tilt-Aware Mondrian Conformal Prediction for Glaucoma Cup-to-Disc Ratio Estimation},
+  author  = {Sreeram, Smriti},
+  year    = {2026},
+  note    = {Preprint Manuscript}
+}</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="#abstract" aria-label="Paper">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/smritisreeram/tilt-aware-mondrian-vcdr" target="_blank" rel="noopener" aria-label="GitHub Repository">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p>
+            Built on public benchmarks: REFUGE, ORIGA-light, and PAPILA (CC BY-NC-ND 3.0; no PAPILA images are redistributed).
+            The website template is adapted from <a href="https://github.com/nerfies/nerfies.github.io" target="_blank" rel="noopener">Nerfies</a> and <a href="https://depth-anything.github.io/" target="_blank" rel="noopener">Depth Anything</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Unobtrusive click-to-zoom lightbox -->
+<div id="imgLightbox" class="img-lightbox" hidden>
+  <button class="lightbox-close" aria-label="Close zoom">&times;</button>
+  <img id="lightboxImg" src="" alt="Zoomed figure" />
+</div>
+
+<script src="./static/js/carousel.js"></script>
+</body>
+</html>

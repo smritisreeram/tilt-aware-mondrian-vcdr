@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 320" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="2" y="2" width="526" height="316" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="20" y="32" font-size="15" font-weight="700" fill="#0f172a">3-Zone Selective Clinical Triage (α = 0.10)</text>
+<rect x="136" y="45" width="12" height="12" rx="2" fill="#0f766e"/><text x="152" y="55" font-size="12" fill="#334155">Defer</text>
+<rect x="214" y="45" width="12" height="12" rx="2" fill="#f59e0b"/><text x="230" y="55" font-size="12" fill="#334155">Specialist Review</text>
+<rect x="372" y="45" width="12" height="12" rx="2" fill="#dc2626"/><text x="388" y="55" font-size="12" fill="#334155">Refer</text>
+<text x="144" y="101" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Tilted · Pooled</text>
+<rect x="154" y="80" width="293.8" height="32" rx="4" fill="#0f766e" fill-opacity="0.84"/>
+<rect x="447.8" y="80" width="62.0" height="32" fill="#f59e0b" fill-opacity="0.92"/>
+<text x="300.9" y="101" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">82.5%</text>
+<text x="478.8" y="101" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f172a">17.4%</text>
+<text x="144" y="157" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Tilted · Mondrian</text>
+<rect x="154" y="136" width="214.5" height="32" rx="4" fill="#0f766e" fill-opacity="0.84"/>
+<rect x="368.5" y="136" width="141.5" height="32" fill="#f59e0b" fill-opacity="0.92"/>
+<text x="261.2" y="157" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">60.2%</text>
+<text x="439.2" y="157" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f172a">39.8%</text>
+<text x="144" y="213" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Non-Tilt · Pooled</text>
+<rect x="154" y="192" width="256.1" height="32" rx="4" fill="#0f766e" fill-opacity="0.84"/>
+<rect x="410.1" y="192" width="87.2" height="32" fill="#f59e0b" fill-opacity="0.92"/>
+<rect x="497.4" y="192" width="12.6" height="32" rx="3" fill="#dc2626" fill-opacity="0.9"/>
+<text x="282.1" y="213" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">72.0%</text>
+<text x="453.8" y="213" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f172a">24.5%</text>
+<text x="144" y="269" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Non-Tilt · Mondrian</text>
+<rect x="154" y="248" width="262.7" height="32" rx="4" fill="#0f766e" fill-opacity="0.84"/>
+<rect x="416.7" y="248" width="80.2" height="32" fill="#f59e0b" fill-opacity="0.92"/>
+<rect x="496.9" y="248" width="13.1" height="32" rx="3" fill="#dc2626" fill-opacity="0.9"/>
+<text x="285.3" y="269" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">73.8%</text>
+<text x="456.8" y="269" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f172a">22.5%</text>
+</svg>

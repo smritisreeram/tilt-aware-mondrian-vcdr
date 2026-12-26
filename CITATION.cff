@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or methodology in your research, please cite it as below."
+title: "Tilt-Aware Mondrian Conformal Prediction for Glaucoma Cup-to-Disc Ratio Estimation"
+type: software
+authors:
+  - family-names: Sreeram
+    given-names: Smriti
+    email: smritisreeram@gmail.com
+year: 2026
+license: MIT
+keywords:
+  - conformal prediction
+  - mondrian calibration
+  - glaucoma screening
+  - vertical cup-to-disc ratio
+  - optic disc tilt
+  - retinal fundus segmentation
+  - uncertainty quantification

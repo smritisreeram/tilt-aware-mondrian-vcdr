@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="4" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="22" y="32" font-size="15" font-weight="700" fill="#0f172a">A. Subgroup AI Error vs. Human Floor</text>
+<rect x="166" y="44" width="12" height="12" rx="2" fill="#0f766e"/><text x="183" y="54" font-size="12" fill="#334155">AI MAE</text>
+<rect x="252" y="44" width="12" height="12" rx="2" fill="#dc2626"/><text x="269" y="54" font-size="12" fill="#334155">Tilted AI</text>
+<rect x="352" y="44" width="12" height="12" rx="2" fill="#f59e0b"/><text x="369" y="54" font-size="12" fill="#334155">Human Floor</text>
+<line x1="162.0" y1="72" x2="162.0" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="162.0" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.00</text>
+<line x1="234.4" y1="72" x2="234.4" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="234.4" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.05</text>
+<line x1="306.8" y1="72" x2="306.8" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="306.8" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.10</text>
+<line x1="379.1" y1="72" x2="379.1" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="379.1" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.15</text>
+<line x1="451.5" y1="72" x2="451.5" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="451.5" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.20</text>
+<text x="152" y="94" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Long AL (≥24.5)</text>
+<rect x="162" y="76" width="78.2" height="15" rx="3" fill="#0f766e" fill-opacity="0.88"/>
+<line x1="222.8" y1="83.5" x2="259.0" y2="83.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="93" width="49.2" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="266.0" y="88" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">1.59×</text>
+<text x="152" y="141" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Normal AL (&lt;24.5)</text>
+<rect x="162" y="123" width="91.2" height="15" rx="3" fill="#0f766e" fill-opacity="0.88"/>
+<line x1="241.6" y1="130.5" x2="263.3" y2="130.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="140" width="50.7" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="270.3" y="135" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">1.81×</text>
+<text x="152" y="188" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Non-Tilted (&lt;1.20)</text>
+<rect x="162" y="170" width="84.0" height="15" rx="3" fill="#0f766e" fill-opacity="0.88"/>
+<line x1="237.3" y1="177.5" x2="256.1" y2="177.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="187" width="50.7" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="263.1" y="182" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">1.66×</text>
+<text x="152" y="235" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Tilted (≥1.20)</text>
+<rect x="162" y="217" width="131.7" height="15" rx="3" fill="#dc2626" fill-opacity="0.88"/>
+<line x1="263.3" y1="224.5" x2="327.0" y2="224.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="234" width="44.9" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="334.0" y="229" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">2.92×</text>
+<text x="152" y="282" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Severe Tilt (≥1.30)</text>
+<rect x="162" y="264" width="189.6" height="15" rx="3" fill="#dc2626" fill-opacity="0.88"/>
+<line x1="257.5" y1="271.5" x2="447.2" y2="271.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="281" width="40.5" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="454.2" y="276" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">4.61×</text>
+<text x="152" y="329" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Severe VF (≤-6 dB)</text>
+<rect x="162" y="311" width="134.6" height="15" rx="3" fill="#0f766e" fill-opacity="0.88"/>
+<line x1="253.2" y1="318.5" x2="347.3" y2="318.5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="162" y="328" width="82.5" height="11" rx="3" fill="#f59e0b" fill-opacity="0.9"/>
+<text x="354.3" y="323" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">1.64×</text>
+<rect x="548" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="566" y="32" font-size="15" font-weight="700" fill="#0f172a">B. 5-Bin Monotonic Tilt Dose-Response</text>
+<rect x="566" y="44" width="12" height="12" rx="2" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e"/><text x="583" y="54" font-size="12" fill="#334155">AI MAE</text>
+<line x1="654" y1="50" x2="674" y2="50" stroke="#f59e0b" stroke-width="2.8"/><text x="680" y="54" font-size="12" fill="#334155">Human Floor</text>
+<line x1="782" y1="50" x2="802" y2="50" stroke="#dc2626" stroke-width="2.8"/><text x="808" y="54" font-size="12" fill="#334155">Pooled 90% Cov</text>
+<line x1="602" y1="326.0" x2="1020" y2="326.0" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594" y="330.0" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.00</text>
+<line x1="602" y1="243.3" x2="1020" y2="243.3" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594" y="247.3" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.05</text>
+<line x1="602" y1="160.7" x2="1020" y2="160.7" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594" y="164.7" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.10</text>
+<line x1="602" y1="78.0" x2="1020" y2="78.0" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594" y="82.0" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0.15</text>
+<line x1="602" y1="119.3" x2="1020" y2="119.3" stroke="#dc2626" stroke-dasharray="5 4" stroke-opacity="0.6"/>
+<text x="1026" y="123.3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">90%</text>
+<rect x="619.8" y="239.5" width="48" height="86.5" rx="4" fill="#0f766e" fill-opacity="0.24" stroke="#0f766e" stroke-width="1.6"/>
+<text x="643.8" y="346" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">[1.00,1.08)</text>
+<text x="643.8" y="364" text-anchor="middle" font-size="11.5" fill="#475569">n=159</text>
+<rect x="703.4" y="227.8" width="48" height="98.2" rx="4" fill="#0f766e" fill-opacity="0.24" stroke="#0f766e" stroke-width="1.6"/>
+<text x="727.4" y="346" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">[1.08,1.14)</text>
+<text x="727.4" y="364" text-anchor="middle" font-size="11.5" fill="#475569">n=131</text>
+<rect x="787.0" y="207.8" width="48" height="118.2" rx="4" fill="#0f766e" fill-opacity="0.24" stroke="#0f766e" stroke-width="1.6"/>
+<text x="811.0" y="346" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">[1.14,1.20)</text>
+<text x="811.0" y="364" text-anchor="middle" font-size="11.5" fill="#475569">n=54</text>
+<rect x="870.6" y="204.1" width="48" height="121.9" rx="4" fill="#0f766e" fill-opacity="0.24" stroke="#0f766e" stroke-width="1.6"/>
+<text x="894.6" y="346" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">[1.20,1.30)</text>
+<text x="894.6" y="364" text-anchor="middle" font-size="11.5" fill="#475569">n=28</text>
+<rect x="954.2" y="109.2" width="48" height="216.8" rx="4" fill="#dc2626" fill-opacity="0.24" stroke="#dc2626" stroke-width="1.6"/>
+<text x="978.2" y="346" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">[≥1.30)</text>
+<text x="978.2" y="364" text-anchor="middle" font-size="11.5" fill="#475569">n=10</text>
+<polyline points="643.8,272.8 727.4,261.2 811.0,268.3 894.6,271.8 978.2,279.0" fill="none" stroke="#f59e0b" stroke-width="2.8"/>
+<circle cx="643.8" cy="272.8" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="727.4" cy="261.2" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="811.0" cy="268.3" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.6" cy="271.8" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="978.2" cy="279.0" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="643.8,109.2 727.4,115.9 811.0,131.6 894.6,122.3 978.2,284.7" fill="none" stroke="#dc2626" stroke-width="2.8"/>
+<circle cx="643.8" cy="109.2" r="5.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="643.8" y="99.2" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">92%</text>
+<circle cx="727.4" cy="115.9" r="5.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="727.4" y="105.9" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">91%</text>
+<circle cx="811.0" cy="131.6" r="5.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="811.0" y="121.6" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">87%</text>
+<circle cx="894.6" cy="122.3" r="5.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="894.6" y="112.3" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">89%</text>
+<circle cx="978.2" cy="284.7" r="5.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="978.2" y="274.7" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">50%</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="4" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="22" y="32" font-size="15" font-weight="700" fill="#0f172a">A. 200-Split Empirical Coverage (α = 0.10)</text>
+<rect x="22" y="44" width="12" height="12" rx="2" fill="#94a3b8"/><text x="39" y="54" font-size="12" fill="#334155">Pooled</text>
+<rect x="108" y="44" width="12" height="12" rx="2" fill="#2563eb"/><text x="125" y="54" font-size="12" fill="#334155">Std Mondrian</text>
+<rect x="234" y="44" width="12" height="12" rx="2" fill="#0f766e"/><text x="251" y="54" font-size="12" fill="#334155">Adaptive-Tail Mondrian</text>
+<line x1="54" y1="307.6" x2="512" y2="307.6" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="47" y="311.6" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">40%</text>
+<line x1="54" y1="234.1" x2="512" y2="234.1" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="47" y="238.1" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">60%</text>
+<line x1="54" y1="160.6" x2="512" y2="160.6" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="47" y="164.6" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">80%</text>
+<line x1="54" y1="123.8" x2="512" y2="123.8" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="47" y="127.8" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#dc2626">90%</text>
+<line x1="54" y1="87.0" x2="512" y2="87.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="47" y="91.0" text-anchor="end" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">100%</text>
+<rect x="65.0" y="119.8" width="20" height="206.2" rx="3" fill="#94a3b8" fill-opacity="0.9"/>
+<rect x="88.0" y="123.7" width="20" height="202.3" rx="3" fill="#2563eb" fill-opacity="0.9"/>
+<rect x="111.0" y="123.7" width="20" height="202.3" rx="3" fill="#0f766e" fill-opacity="0.9"/>
+<text x="98.0" y="346" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Non-Tilted</text>
+<text x="98.0" y="364" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">&lt;1.20</text>
+<rect x="156.6" y="115.1" width="20" height="210.9" rx="3" fill="#94a3b8" fill-opacity="0.9"/>
+<rect x="179.6" y="122.5" width="20" height="203.5" rx="3" fill="#2563eb" fill-opacity="0.9"/>
+<rect x="202.6" y="122.5" width="20" height="203.5" rx="3" fill="#0f766e" fill-opacity="0.9"/>
+<text x="189.6" y="346" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Long AL</text>
+<text x="189.6" y="364" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">≥24.5</text>
+<rect x="248.2" y="161.6" width="20" height="164.4" rx="3" fill="#dc2626" fill-opacity="0.9"/>
+<rect x="271.2" y="121.3" width="20" height="204.7" rx="3" fill="#2563eb" fill-opacity="0.9"/>
+<rect x="294.2" y="121.3" width="20" height="204.7" rx="3" fill="#0f766e" fill-opacity="0.9"/>
+<text x="281.2" y="346" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Tilted FT</text>
+<text x="281.2" y="364" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">≥1.20</text>
+<rect x="339.8" y="182.8" width="20" height="143.2" rx="3" fill="#dc2626" fill-opacity="0.9"/>
+<rect x="362.8" y="120.0" width="20" height="206.0" rx="3" fill="#2563eb" fill-opacity="0.9"/>
+<rect x="385.8" y="120.0" width="20" height="206.0" rx="3" fill="#0f766e" fill-opacity="0.9"/>
+<text x="372.8" y="346" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Tilted Frz</text>
+<text x="372.8" y="364" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">≥1.20</text>
+<rect x="431.4" y="269.0" width="20" height="57.0" rx="3" fill="#dc2626" fill-opacity="0.9"/>
+<rect x="454.4" y="151.0" width="20" height="175.0" rx="3" fill="#2563eb" fill-opacity="0.9"/>
+<rect x="477.4" y="114.2" width="20" height="211.8" rx="3" fill="#0f766e" fill-opacity="0.9"/>
+<text x="464.4" y="346" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Severe</text>
+<text x="464.4" y="364" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">≥1.30</text>
+<rect x="548" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="566" y="32" font-size="15" font-weight="700" fill="#0f172a">B. Tilted-Disc Recovery Across Ablations</text>
+<circle cx="726" cy="50" r="5.5" fill="#dc2626"/><text x="737" y="54" font-size="12" fill="#334155">Pooled</text>
+<circle cx="808" cy="50" r="5.5" fill="#0f766e"/><text x="819" y="54" font-size="12" fill="#334155">Mondrian / Adaptive-Tail</text>
+<line x1="738.2" y1="76" x2="738.2" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="738.2" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">60%</text>
+<line x1="814.7" y1="76" x2="814.7" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="814.7" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">70%</text>
+<line x1="891.1" y1="76" x2="891.1" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="891.1" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">80%</text>
+<line x1="967.6" y1="76" x2="967.6" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="967.6" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">90%</text>
+<line x1="1044.0" y1="76" x2="1044.0" y2="352" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+<text x="1044.0" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">100%</text>
+<text x="690" y="96" text-anchor="end" font-size="12.5" fill="#0f172a">α = 0.20 (80%)</text>
+<line x1="891.1" y1="82" x2="891.1" y2="102" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="769.1" y1="92" x2="894.5" y2="92" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="769.1" cy="92" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="894.5" cy="92" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="135" text-anchor="end" font-size="12.5" fill="#0f172a">Mean Experts</text>
+<line x1="967.6" y1="121" x2="967.6" y2="141" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="888.9" y1="131" x2="972.8" y2="131" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="888.9" cy="131" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="972.8" cy="131" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="174" text-anchor="end" font-size="12.5" fill="#0f172a">Senior Expert 1</text>
+<line x1="967.6" y1="160" x2="967.6" y2="180" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="855.6" y1="170" x2="968.2" y2="170" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="855.6" cy="170" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="968.2" cy="170" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="213" text-anchor="end" font-size="12.5" fill="#0f172a">Expert 2 Only</text>
+<line x1="967.6" y1="199" x2="967.6" y2="219" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="895.5" y1="209" x2="970.7" y2="209" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="895.5" cy="209" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="970.7" cy="209" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="252" text-anchor="end" font-size="12.5" fill="#0f172a">OS Left Eye</text>
+<line x1="967.6" y1="238" x2="967.6" y2="258" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="870.3" y1="248" x2="969.7" y2="248" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="870.3" cy="248" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="969.7" cy="248" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="291" text-anchor="end" font-size="12.5" fill="#0f172a">Random 1-Eye</text>
+<line x1="967.6" y1="277" x2="967.6" y2="297" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="902.0" y1="287" x2="978.2" y2="287" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="902.0" cy="287" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="978.2" cy="287" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="690" y="330" text-anchor="end" font-size="12.5" fill="#0f172a">α = 0.05 (95%)</text>
+<line x1="1005.8" y1="316" x2="1005.8" y2="336" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="975.9" y1="326" x2="1010.7" y2="326" stroke="#0f766e" stroke-width="3.2" stroke-opacity="0.55"/>
+<circle cx="975.9" cy="326" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="1010.7" cy="326" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+</svg>

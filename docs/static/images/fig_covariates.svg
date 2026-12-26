@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="4" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="22" y="32" font-size="15" font-weight="700" fill="#0f172a">A. 10-Covariate Regression (Clustered OLS)</text>
+<line x1="194.0" y1="54" x2="194.0" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="194.0" y="372" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-0.02</text>
+<line x1="250.0" y1="54" x2="250.0" y2="352" stroke="#0f172a" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="250.0" y="372" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">+0.00</text>
+<line x1="306.0" y1="54" x2="306.0" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="306.0" y="372" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">+0.02</text>
+<line x1="362.0" y1="54" x2="362.0" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="362.0" y="372" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">+0.04</text>
+<line x1="418.0" y1="54" x2="418.0" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="418.0" y="372" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">+0.06</text>
+<text x="142" y="74" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Disc Tilt (≥1.20)</text>
+<line x1="287.5" y1="70" x2="411.3" y2="70" stroke="#dc2626" stroke-width="3.2"/>
+<circle cx="349.4" cy="70" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="74" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">p=0.0016</text>
+<text x="142" y="111" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">Glaucoma</text>
+<line x1="227.9" y1="107" x2="342.7" y2="107" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="285.3" cy="107" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="111" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.2296</text>
+<text x="142" y="148" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">Pseudophakic IOL</text>
+<line x1="246.4" y1="144" x2="323.1" y2="144" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="284.7" cy="144" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="148" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.0766</text>
+<text x="142" y="185" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">Age (+10 yr)</text>
+<line x1="243.3" y1="181" x2="276.3" y2="181" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="259.8" cy="181" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="185" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.2414</text>
+<text x="142" y="222" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">CCT (+50 μm)</text>
+<line x1="210.5" y1="218" x2="260.9" y2="218" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="235.7" cy="218" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="222" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.2676</text>
+<text x="142" y="259" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">IOP (+5 mmHg)</text>
+<line x1="205.2" y1="255" x2="259.0" y2="255" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="232.1" cy="255" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="259" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.1896</text>
+<text x="142" y="296" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">Female Sex</text>
+<line x1="180.8" y1="292" x2="274.9" y2="292" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="227.9" cy="292" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="296" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.3569</text>
+<text x="142" y="333" text-anchor="end" font-size="12.5" font-weight="500" fill="#334155">Axial Len (≥24.5)</text>
+<line x1="171.0" y1="329" x2="255.6" y2="329" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="213.3" cy="329" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="333" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="400" fill="#64748b">p=0.0901</text>
+<rect x="548" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="566" y="32" font-size="15" font-weight="700" fill="#0f172a">B. Coverage Across Clinical Axes (α = 0.10)</text>
+<circle cx="704" cy="50" r="5.5" fill="#94a3b8"/><text x="715" y="54" font-size="12" fill="#334155">Pooled</text>
+<circle cx="788" cy="50" r="5.5" fill="#0f766e"/><text x="799" y="54" font-size="12" fill="#334155">Adaptive-Tail Mondrian</text>
+<line x1="743.0" y1="76" x2="743.0" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="743.0" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">70%</text>
+<line x1="837.1" y1="76" x2="837.1" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="837.1" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">80%</text>
+<line x1="931.1" y1="76" x2="931.1" y2="352" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="931.1" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#dc2626">90%</text>
+<line x1="1025.2" y1="76" x2="1025.2" y2="352" stroke="#e2e8f0" stroke-dasharray="2 3" stroke-width="1"/>
+<text x="1025.2" y="372" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">100%</text>
+<text x="686" y="96" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">High IOP (≥21)</text>
+<line x1="988.2" y1="92" x2="942.4" y2="92" stroke="#cbd5e1" stroke-width="2.8"/>
+<circle cx="988.2" cy="92" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="942.4" cy="92" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="135" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Phakic Lens</text>
+<line x1="957.6" y1="131" x2="934.9" y2="131" stroke="#cbd5e1" stroke-width="2.8"/>
+<circle cx="957.6" cy="131" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="934.9" cy="131" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="174" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Long AL (≥24.5)</text>
+<line x1="953.4" y1="170" x2="934.4" y2="170" stroke="#cbd5e1" stroke-width="2.8"/>
+<circle cx="953.4" cy="170" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="934.4" cy="170" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="213" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Female Sex</text>
+<line x1="937.3" y1="209" x2="932.3" y2="209" stroke="#cbd5e1" stroke-width="2.8"/>
+<circle cx="937.3" cy="209" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="932.3" cy="209" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="252" text-anchor="end" font-size="12.5" font-weight="500" fill="#0f172a">Thin CCT (&lt;520)</text>
+<line x1="929.8" y1="248" x2="932.8" y2="248" stroke="#cbd5e1" stroke-width="2.8"/>
+<circle cx="929.8" cy="248" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="932.8" cy="248" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="291" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Tilted (≥1.20)</text>
+<line x1="817.9" y1="287" x2="926.6" y2="287" stroke="#0f766e" stroke-width="2.8"/>
+<circle cx="817.9" cy="287" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="926.6" cy="287" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="686" y="330" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f172a">Severe VF (≤-6)</text>
+<line x1="799.2" y1="326" x2="946.7" y2="326" stroke="#0f766e" stroke-width="2.8"/>
+<circle cx="799.2" cy="326" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="946.7" cy="326" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+</svg>
